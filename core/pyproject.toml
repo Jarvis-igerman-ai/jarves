@@ -53,5 +53,5 @@ markers = ["beta_gate: runs with the real default (beta features opt-in OFF)"]
 testpaths = ["tests"]
 
 [build-system]
-requires = ["uv_build>=0.9.4,<0.14.0"]
+requires = ["uv_build>=0.9.4,<0.15.0"]
 build-backend = "uv_build"
